@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Slab", serif;
+}
+
+
+nav {
+  background-color: black;
+  color: white;
+  padding: 12px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav h1 {
+  font-size: 18px;
+}
+
+
+.container {
+  padding: 40px;
+  min-height: 100vh;
+}
+
+form {
+  padding: 20px;
+  border: 1px solid rgb(215, 215, 215);
+  border-radius: 10px;
+}
+
+form input {
+  padding: 10px;
+  width: 100%;
+  margin: 20px 0px;
+}
+
+form button {
+  background-color: black;
+  width: 100%;
+  border: none;
+  color: white;
+  padding: 10px 0px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+form button:hover {
+  background-color: darkslategray;
+}
+
+
+.list-group {
+  margin: 20px;
+  list-style: none;
+}
+
+.list-group-item {
+  margin: 10px 0px;
+  border: 1px solid rgb(216, 216, 216);
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.list-group-item p {
+  color: gray;
+  font-size: 12px;
+  margin: 10px 0px;
+}
+
+
+.list-group-item h1 {
+  font-size: 24px;
+}
+
+.list-group-item span {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
+.list-group-item button {
+  border: none;
+  margin: 0px 5px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.edit-btn {
+  background-color: yellow;
+}
+
+.delete-btn {
+  background-color: red;
+  color: white;
+}
+
+
+.logo {
+  filter: invert();
+}
